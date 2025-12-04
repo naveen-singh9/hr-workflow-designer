@@ -1,0 +1,13 @@
+:root{
+  --bg:#f5f7fb;
+  --panel:#ffffff;
+  --muted:#6b7280;
+}
+*{box-sizing:border-box}
+html,body,#root{height:100%;margin:0}
+.app-shell{display:grid;grid-template-columns:220px 1fr 360px;height:100vh;background:var(--bg)}
+.sidebar{background:var(--panel);padding:12px;border-right:1px solid #e6e9ef}
+.canvas-area{padding:12px}
+.right-panel{background:var(--panel);padding:12px;border-left:1px solid #e6e9ef;overflow:auto}
+.header{font-weight:600;margin-bottom:8px}
+.small{font-size:13px;color:var(--muted)}
